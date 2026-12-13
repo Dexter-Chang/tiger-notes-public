@@ -100,6 +100,11 @@
 - [Claude Gmail 連接器：權限範圍與限制方式](<notes/gmail/Claude-Gmail-連接器-權限範圍與限制方式.md>)
 - [Gmail 分類與篩選器：通知信被歸到促銷內容怎麼辦](<notes/gmail/Gmail-分類與篩選器-通知信被歸到促銷內容怎麼辦.md>)
 
+## GO
+
+- [圍棋棋子形制：單面凸與雙面凸](<notes/GO/圍棋棋子形制-單面凸與雙面凸.md>)
+- [雲子驗收與新老雲子辨識](<notes/GO/雲子驗收與新老雲子辨識.md>)
+
 ## javascript
 
 - [Google Apps Script 串 Gemini：表單送出自動分類與寄信](<notes/javascript/Google-Apps-Script-串-Gemini-表單送出自動分類與寄信.md>)
@@ -162,8 +167,3 @@
 - [本機 server 只綁 127.0.0.1 還不夠：瀏覽器簡單請求與 DNS rebinding](<notes/security/本機-server-只綁-127.0.0.1-還不夠-簡單請求與-DNS-rebinding.md>)
 - [用安全金鑰保護 Claude 與 Codex 帳號：官方規則整理](<notes/security/用安全金鑰保護-Claude-與-Codex-帳號-官方規則整理.md>)
 - [私人筆記公開前的去識別化：單向匯出、allowlist 與事後掃描](<notes/security/私人筆記公開前的去識別化-單向匯出-allowlist-與事後掃描.md>)
-
-## weiqi
-
-- [圍棋棋子形制：單面凸與雙面凸](<notes/weiqi/圍棋棋子形制-單面凸與雙面凸.md>)
-- [雲子驗收與新老雲子辨識](<notes/weiqi/雲子驗收與新老雲子辨識.md>)
